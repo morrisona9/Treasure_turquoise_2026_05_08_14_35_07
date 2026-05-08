@@ -1,0 +1,72 @@
+.container {
+    background-color: #a8a3e5;
+    width: 1000px;
+    height: 700px;
+    margin: auto;
+    position: relative;
+}
+
+canvas {
+    position: absolute;
+    left: 375px;
+    top: 70px;
+}
+
+
+.profile {
+    background-color: #ffd3ec;
+    width: 320px;
+    height: 560px;
+    position: absolute;
+    left: 560px;
+    top: 60px;
+    border: solid #c85fa7 3px;
+    padding: 15px;
+}
+
+h1 {
+    text-align: center;
+    color: #c85fa7;
+}
+
+h2 {
+    text-align: center;
+    color: #7d67d9;
+}
+
+h3 {
+    color: #c85fa7;
+    margin-bottom: 5px;
+}
+
+
+.bio {
+    margin-top: 20px;
+}
+
+.likes {
+    margin-top: 15px;
+}
+
+.dislikes {
+    margin-top: 15px;
+}
+
+.looking {
+    margin-top: 15px;
+}
+
+.fact {
+    margin-top: 15px;
+}
+
+.button {
+    background-color: #ff9ed2;
+    width: 130px;
+    height: 35px;
+    text-align: center;
+    position: relative;
+    left: 90px;
+    top: 20px;
+    border: solid #c85fa7 2px;
+}
